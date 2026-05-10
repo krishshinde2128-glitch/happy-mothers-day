@@ -1,0 +1,89 @@
+@import "tailwindcss";
+
+@theme {
+  --color-leather-dark: #2C1810;
+  --color-leather-mid: #5C2E1A;
+  --color-leather-accent: #8B4513;
+  --color-leather-ruby: #7A1C2E;
+  --color-page-cream: #F5ECD7;
+  --color-page-shadow: #E8D5B0;
+  --color-ink-dark: #1A0F0A;
+  --color-ink-sepia: #5C3D1E;
+  --color-gold-star: #D4AF37;
+  --color-gold-glow: #FFD700;
+  --color-glass-bg: rgba(44, 24, 16, 0.45);
+  --color-glass-border: rgba(212, 175, 55, 0.3);
+
+  --font-serif: "Playfair Display", serif;
+  --font-script: "Pinyon Script", cursive;
+  --font-sans: "DM Sans", sans-serif;
+}
+
+@layer base {
+  :root {
+    --leather-dark: #2C1810;
+    --leather-mid: #5C2E1A;
+    --leather-accent: #8B4513;
+    --leather-ruby: #7A1C2E;
+    --page-cream: #F5ECD7;
+    --page-shadow: #E8D5B0;
+    --ink-dark: #1A0F0A;
+    --ink-sepia: #5C3D1E;
+    --gold-star: #D4AF37;
+    --gold-glow: #FFD700;
+    --glass-bg: rgba(44, 24, 16, 0.45);
+    --glass-border: rgba(212, 175, 55, 0.3);
+  }
+
+  body {
+    margin: 0;
+    padding: 0;
+    background: radial-gradient(ellipse at center, #3D1F12 0%, #1A0A05 100%);
+    color: white;
+    min-height: 100vh;
+    overflow-x: hidden;
+    font-family: var(--font-sans);
+  }
+}
+
+.noise-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 9999;
+  opacity: 0.03;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
+}
+
+.watermark {
+  position: fixed;
+  font-family: var(--font-serif);
+  font-size: 15rem;
+  color: rgba(255, 255, 255, 0.03);
+  pointer-events: none;
+  z-index: -1;
+  user-select: none;
+}
+
+.book-shadow {
+  box-shadow: 0 40px 80px rgba(0, 0, 0, 0.6);
+}
+
+.page-tear {
+  clip-path: polygon(0% 0%, 100% 0%, 100% 100%, 0% 100%, 2% 98%, 0% 95%, 3% 90%, 1% 85%, 2% 80%, 0% 75%, 2% 70%, 1% 65%, 3% 60%, 1% 55%, 2% 50%, 0% 45%, 2% 40%, 1% 35%, 3% 30%, 1% 25%, 2% 20%, 0% 15%, 2% 10%, 1% 5%);
+}
+
+.pulsing-gold {
+  animation: gold-glow 2s infinite;
+}
+
+@keyframes gold-glow {
+  0% { box-shadow: 0 0 8px #FFD700; }
+  50% { box-shadow: 0 0 20px #FFD700; }
+  100% { box-shadow: 0 0 8px #FFD700; }
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Pinyon+Script&family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap');
