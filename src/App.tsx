@@ -11,7 +11,7 @@ import {
 import { useTypewriter } from './hooks/useTypewriter';
 import { cn } from './lib/utils';
 
-const LETTER_BODY = `To the woman who means the world to us,
+const LETTER_BODY = `to the woman who means the world to us,
 Happy Mother’s Day ❤️
 
 You are more than just our mother,
@@ -61,7 +61,7 @@ export default function App() {
   const bookRef = useRef<any>(null);
   const inputRefs = useRef<(HTMLInputElement | null)[]>([]);
 
-  const { displayedText, isDone } = useTypewriter(showLetter ? LETTER_BODY : '', 35);
+  const { displayedText, isDone } = useTypewriter(showLetter ? LETTER_BODY : '', 15);
 
   const handleReset = () => {
     setActiveTab('memories');

@@ -101,7 +101,7 @@ export const InnerPage1 = forwardRef<HTMLDivElement, PageProps>((props, ref) => 
 export const InnerPage2 = forwardRef<HTMLDivElement, PageProps>((props, ref) => {
   return (
     <PageBase ref={ref} pageNumber={2}>
-      <h2 className="text-xl font-serif text-[#1A0F0A] mb-8">Where It All Began</h2>
+      <h2 className="text-xl font-serif text-[#1A0F0A] mb-8">From Us To The Strongest Woman We Know</h2>
       <div className="flex flex-col items-center flex-1">
         <Polaroid label="The Early Days" rotation={-3} imgSrc="/photo1.jpg" />
         <p className="mt-8 font-script text-[#5C3D1E] text-center max-w-[200px]">Every great story has a beautiful beginning...</p>
@@ -114,10 +114,15 @@ export const InnerPage2 = forwardRef<HTMLDivElement, PageProps>((props, ref) => 
 export const InnerPage3 = forwardRef<HTMLDivElement, PageProps>((props, ref) => (
   <PageBase ref={ref} pageNumber={3}>
     <h2 className="text-xl font-serif text-[#1A0F0A] mb-4">The Little Things</h2>
-    <svg viewBox="0 0 100 10" className="w-24 text-[#5C3D1E]/20 mb-12"><path d="M0 5 Q25 0, 50 5 T100 5" fill="none" stroke="currentColor" strokeWidth="2" /></svg>
-    <div className="flex gap-2 justify-center items-start mt-4">
-      <Polaroid size="sm" label="Beautiful" rotation={2} imgSrc="/photo2.jpg" />
-      <Polaroid size="sm" label="Sunny Days" rotation={-4} imgSrc="/photo3.jpg" />
+    <svg viewBox="0 0 100 10" className="w-24 text-[#5C3D1E]/20 mb-4"><path d="M0 5 Q25 0, 50 5 T100 5" fill="none" stroke="currentColor" strokeWidth="2" /></svg>
+    <div className="flex-1 flex flex-col items-center justify-center w-full pb-8">
+      <div className="flex gap-4 justify-center items-start z-0 relative">
+        <Polaroid size="sm" label="Beautiful" rotation={2} imgSrc="/photo16.jpg" />
+        <Polaroid size="sm" label="Sunny Days" rotation={-4} imgSrc="/photo3.jpg" />
+      </div>
+      <div className="z-10 -mt-16 ml-4">
+        <Polaroid size="sm" label="Sweet Memories" rotation={1} imgSrc="/photo17.jpg" />
+      </div>
     </div>
   </PageBase>
 ));
@@ -138,7 +143,7 @@ export const InnerPage4 = forwardRef<HTMLDivElement, PageProps>((props, ref) => 
 export const InnerPage5 = forwardRef<HTMLDivElement, PageProps>((props, ref) => (
   <PageBase ref={ref} pageNumber={5}>
     <h2 className="text-xl font-serif text-[#1A0F0A] mb-4">What irritates Mom the most? 😂</h2>
-    <div className="flex flex-col gap-3 overflow-y-auto pr-2">
+    <div className="flex flex-col gap-4 overflow-y-auto pr-2">
       {[
         "“muma shopping la chalna\"",
         "\"mumma aaj kya dete khayla\"",
@@ -153,8 +158,8 @@ export const InnerPage5 = forwardRef<HTMLDivElement, PageProps>((props, ref) => 
         "“MODI” 😂"
       ].map((phrase, i) => (
         <div key={i} className="flex gap-3 items-start">
-          <span className="text-[#8B4513]/40 text-xs mt-1">•</span>
-          <p className="text-[0.85rem] font-serif italic text-[#5C3D1E] leading-tight">{phrase}</p>
+          <span className="text-[#8B4513]/40 text-sm mt-1.5">•</span>
+          <p className="text-base font-serif italic text-[#5C3D1E] leading-relaxed">{phrase}</p>
         </div>
       ))}
     </div>
